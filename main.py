@@ -21,9 +21,8 @@ def home():
             im = Image.open(file_path)
             rgb_img = im.convert('RGB')
             img_arry = np.asarray(rgb_img)
-            print(type(img_arry))
-            print(img_arry.shape)
-            
+            pixel_arry = img_arry.reshape(-1,3)
+            print(pixel_arry[0])            
                 
                 
             
