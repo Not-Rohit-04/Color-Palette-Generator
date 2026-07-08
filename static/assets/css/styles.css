@@ -2,6 +2,11 @@
     text-align: center;
 }
 
+.preview-img{
+    width:95%;
+    height:95%;
+    object-fit:cover;
+}
 .upload-box{
     width:500px;
     height:250px;

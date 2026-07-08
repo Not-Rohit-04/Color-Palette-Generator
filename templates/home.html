@@ -5,6 +5,10 @@
 <form method="POST" enctype="multipart/form-data">
 
     <div class="upload-box">
+        {%if img%}
+        <img src="{{img}}" class="preview-img"/>
+        {%else%}
+
         <p class="info">Upload an image</p>
 
         <input
@@ -13,6 +17,7 @@
             accept="image/*"
             required
         >
+        {%endif%}
     </div>
 
     <div class="btn-container">
