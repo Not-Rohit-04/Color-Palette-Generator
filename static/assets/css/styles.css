@@ -3,9 +3,11 @@
 }
 
 .preview-img{
-    width:95%;
-    height:95%;
-    object-fit:cover;
+    max-width:95%;
+    max-height:95%;
+    width: auto;
+    height: auto;
+    object-fit:contain;
 }
 .upload-box{
     width:500px;
@@ -29,4 +31,23 @@
 
 .generate-btn{
     padding:10px 25px;
+}
+
+.palette{
+    width:500px;
+    margin:30px auto;
+}
+
+.palette-row{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:12px;
+}
+
+.color-box{
+    width:50px;
+    height:50px;
+    border-radius:8px;
+    border:1px solid #ccc;
 }

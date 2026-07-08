@@ -1,40 +1,31 @@
-{%extends 'base.html'%}
-
-{%block content%}
+{%extends 'base.html'%} {%block content%}
 <h1 class="title">Image to Colour Pallet Generator</h1>
 <form method="POST" enctype="multipart/form-data">
+  <div class="upload-box">
+    {%if img%}
+    <img src="{{img}}" class="preview-img" />
+    {%else%}
 
-    <div class="upload-box">
-        {%if img%}
-        <img src="{{img}}" class="preview-img"/>
-        {%else%}
+    <p class="info">Upload an image</p>
 
-        <p class="info">Upload an image</p>
-
-        <input
-            type="file"
-            name="image"
-            accept="image/*"
-            required
-        >
-        {%endif%}
-    </div>
-
-    <div class="btn-container">
-        <button class="generate-btn" type="submit">
-            Generate Palette
-        </button>
-    </div>
-
-</form>
-<div>
-    {%if hex_string%}
-    {%for hex_code in hex_string%}
-    <li>{{hex_code}}</li>
-    {%endfor%}
+    <input type="file" name="image" accept="image/*" required />
     {%endif%}
+  </div>
 
+  <div class="btn-container">
+    <button class="generate-btn" type="submit">Generate Palette</button>
+  </div>
+</form>
+
+{%if color_data %}
+<div class="palette">
+  {% for hex_code, color in color_data %}
+
+  <div class="palette-row">
+    <div class="color-box" style="background-color: {{hex_code}};"></div>
+
+    <span>{{ hex_code }}</span>
+  </div>
+  {%endfor%}
 </div>
-
-
-{%endblock%}
+{%endif%} {%endblock%}
