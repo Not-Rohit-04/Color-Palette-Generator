@@ -1,0 +1,27 @@
+.title{
+    text-align: center;
+}
+
+.upload-box{
+    width:500px;
+    height:250px;
+
+    border:2px dashed gray;
+    border-radius:10px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    margin:auto;
+}
+.btn-container{
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.generate-btn{
+    padding:10px 25px;
+}

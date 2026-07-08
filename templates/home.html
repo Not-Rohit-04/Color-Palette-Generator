@@ -1,0 +1,25 @@
+{%extends 'base.html'%}
+
+{%block content%}
+<h1 class="title">Image to Colour Pallet Generator</h1>
+<form method="POST" enctype="multipart/form-data">
+
+    <div class="upload-box">
+        <p class="info">Upload an image</p>
+
+        <input
+            type="file"
+            name="image"
+            accept="image/*"
+            required
+        >
+    </div>
+
+    <div class="btn-container">
+        <button class="generate-btn" type="submit">
+            Generate Palette
+        </button>
+    </div>
+
+</form>
+{%endblock%}
