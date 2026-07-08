@@ -27,4 +27,14 @@
     </div>
 
 </form>
+<div>
+    {%if hex_string%}
+    {%for hex_code in hex_string%}
+    <li>{{hex_code}}</li>
+    {%endfor%}
+    {%endif%}
+
+</div>
+
+
 {%endblock%}
